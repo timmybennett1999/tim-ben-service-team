@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tim Ben Service Team - Landscape Design, Concrete Restoration, and Painting.">
+  <title>Tim Ben Service Team | Landscape • Concrete • Painting</title>
+  <style>
+    :root{
+      --green:#24543b;
+      --green2:#38704f;
+      --cream:#f6f3ea;
+      --dark:#17231c;
+      --gold:#d7a84b;
+      --white:#fff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:var(--cream);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .hero{
+      min-height:88vh;display:flex;align-items:center;
+      background:linear-gradient(120deg,rgba(15,39,25,.94),rgba(36,84,59,.78)),
+      url("https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1800&q=85") center/cover;
+      color:white;padding:70px 7%;
+    }
+    .hero-inner{max-width:900px}
+    .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+      padding:8px 14px;border-radius:30px;margin-bottom:20px;font-size:.9rem}
+    h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.95;letter-spacing:-3px;margin-bottom:24px}
+    .hero p{font-size:clamp(1.1rem,2vw,1.45rem);max-width:680px;color:#edf5ee;margin-bottom:32px}
+    .buttons{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{padding:14px 22px;border-radius:8px;font-weight:700;display:inline-block}
+    .btn-primary{background:var(--gold);color:#17231c}
+    .btn-secondary{border:1px solid rgba(255,255,255,.6);color:#fff}
+    section{padding:80px 7%}
+    .section-head{max-width:760px;margin-bottom:42px}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.8rem;color:var(--green2);font-weight:800;margin-bottom:8px}
+    h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;margin-bottom:15px}
+    .section-head p{color:#59645d}
+    .services{background:#fff}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{padding:30px;border:1px solid #e1e5df;border-radius:16px;background:#fbfcfa}
+    .icon{font-size:2.3rem;margin-bottom:15px}
+    .card h3{font-size:1.35rem;margin-bottom:10px}
+    .card p{color:#667069}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-photo{min-height:430px;border-radius:20px;background:url("https://images.unsplash.com/photo-1598902108854-10e335adac99?auto=format&fit=crop&w=1200&q=85") center/cover}
+    .checks{margin-top:22px;display:grid;gap:12px}
+    .checks div{font-weight:700}
+    .checks span{color:var(--green2);margin-right:8px}
+    .cta{background:var(--green);color:#fff;text-align:center}
+    .cta p{max-width:650px;margin:0 auto 25px;color:#e1eee5}
+    footer{background:#111a14;color:#dbe5dd;padding:28px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.92rem}
+    @media(max-width:800px){
+      .grid,.about{grid-template-columns:1fr}
+      .about-photo{min-height:300px;order:2}
+      section{padding:60px 6%}
+      .hero{padding:60px 6%;min-height:82vh}
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge">Local Service • Quality Work • Reliable Team</div>
+    <h1>Tim Ben<br>Service Team</h1>
+    <p>Professional landscape design, concrete restoration, and painting services to make your property look its best.</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="#contact">Get a Free Estimate</a>
+      <a class="btn btn-secondary" href="#services">View Our Services</a>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="services">
+  <div class="section-head">
+    <div class="eyebrow">What we do</div>
+    <h2>Services built around your property.</h2>
+    <p>From outdoor spaces to refreshed surfaces, Tim Ben Service Team brings dependable workmanship and attention to detail.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="icon">🌿</div>
+      <h3>Landscape Design</h3>
+      <p>Thoughtful outdoor designs that improve curb appeal, usability, and the overall look of your property.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🧱</div>
+      <h3>Concrete Restoration</h3>
+      <p>Restore tired concrete surfaces and give driveways, patios, walkways, and other areas a fresh appearance.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🎨</div>
+      <h3>Painting</h3>
+      <p>Interior and exterior painting solutions designed to refresh and protect your property.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="about">
+    <div>
+      <div class="eyebrow">Why choose us</div>
+      <h2>We care about the finished result.</h2>
+      <p>Tim Ben Service Team is focused on quality service, clean work, and helping customers get the property they want.</p>
+      <div class="checks">
+        <div><span>✓</span> Quality-focused workmanship</div>
+        <div><span>✓</span> Professional and dependable service</div>
+        <div><span>✓</span> Residential property improvements</div>
+        <div><span>✓</span> Free estimates</div>
+      </div>
+    </div>
+    <div class="about-photo" aria-label="Landscaping work"></div>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div class="section-head" style="margin:0 auto 25px;color:white">
+    <div class="eyebrow" style="color:#d7e9dc">Start your project</div>
+    <h2>Ready to improve your property?</h2>
+  </div>
+  <p>Contact Tim Ben Service Team for a free estimate and let's talk about your next landscape, concrete, or painting project.</p>
+  <!-- Replace the phone number and email below with your real contact information. -->
+  <div class="buttons" style="justify-content:center">
+    <a class="btn btn-primary" href="tel:+18053806628">Call for an Estimate: (805) 380-6628</a>
+    <a class="btn btn-secondary" href="mailto:timmybennett1999@gmail.com">Email Us: timmybennett1999@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div><strong>Tim Ben Service Team</strong></div>
+  <div>Landscape Design • Concrete Restoration • Painting</div>
+  <div>© 2026 Tim Ben Service Team</div>
+</footer>
+
+</body>
+</html>
